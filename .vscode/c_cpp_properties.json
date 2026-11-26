@@ -8,9 +8,9 @@
         {
             "name": "PlatformIO",
             "includePath": [
-                "C:/Users/micha/Documents/PlatformIO/Projects/261124-092347-arduino-blink/include",
-                "C:/Users/micha/Documents/PlatformIO/Projects/261124-092347-arduino-blink/src",
-                "C:/Users/micha/Documents/PlatformIO/Projects/261124-092347-arduino-blink/.pio/libdeps/esp32-s3-devkitc-1/ESP32Servo/src",
+                "C:/Users/micha/Documents/GitHub/esp32/include",
+                "C:/Users/micha/Documents/GitHub/esp32/src",
+                "C:/Users/micha/Documents/GitHub/esp32/.pio/libdeps/esp32-s3-devkitc-1/ESP32Servo/src",
                 "C:/Users/micha/.platformio/packages/framework-arduinoespressif32/cores/esp32",
                 "C:/Users/micha/.platformio/packages/framework-arduinoespressif32-esp32s3-libs/qio_qspi/include",
                 "C:/Users/micha/.platformio/packages/framework-arduinoespressif32-esp32s3-libs/include/newlib/platform_include",
@@ -452,9 +452,9 @@
             "browse": {
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
-                    "C:/Users/micha/Documents/PlatformIO/Projects/261124-092347-arduino-blink/include",
-                    "C:/Users/micha/Documents/PlatformIO/Projects/261124-092347-arduino-blink/src",
-                    "C:/Users/micha/Documents/PlatformIO/Projects/261124-092347-arduino-blink/.pio/libdeps/esp32-s3-devkitc-1/ESP32Servo/src",
+                    "C:/Users/micha/Documents/GitHub/esp32/include",
+                    "C:/Users/micha/Documents/GitHub/esp32/src",
+                    "C:/Users/micha/Documents/GitHub/esp32/.pio/libdeps/esp32-s3-devkitc-1/ESP32Servo/src",
                     "C:/Users/micha/.platformio/packages/framework-arduinoespressif32/cores/esp32",
                     "C:/Users/micha/.platformio/packages/framework-arduinoespressif32-esp32s3-libs/qio_qspi/include",
                     "C:/Users/micha/.platformio/packages/framework-arduinoespressif32-esp32s3-libs/include/newlib/platform_include",
