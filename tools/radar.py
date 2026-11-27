@@ -137,13 +137,13 @@ while running:
             running = False
 
     for line in read_serial_lines():
-        handle_line(line)
+     handle_line(line)
 
     screen.fill(BACKGROUND)
     draw_grid()
     draw_dots()
     pygame.draw.line(screen, SWEEP, CENTER,
-                     polar_to_screen(current_angle, MAX_RANGE_CM), 3)
+    polar_to_screen(current_angle, MAX_RANGE_CM), 3)
     draw_text()
     pygame.display.flip()
     clock.tick(60)        # 60 frames per second
